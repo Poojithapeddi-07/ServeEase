@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Categories — ServEase</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body class="theme-purple">
+  <header class="nav">
+    <div class="brand"><span class="brand-mark">S</span><span>ServEase</span></div>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="how.html">How It Works</a>
+      <a href="provider.html">Become a Provider</a>
+      <a href="signin.html">Sign In</a>
+      <a href="join.html" class="btn primary">Get Started</a>
+    </nav>
+    <button class="nav-toggle" aria-label="menu" onclick="toggleMobileMenu()">☰</button>
+  </header>
+
+  <main class="page-wrap" >
+    <section class="page-hero">
+      <h1>All Service Categories</h1>
+      <p class="lead">Pick a category to explore providers and book instantly.</p>
+    </section>
+
+    <section class="categories-grid" style="padding: 60px;">
+      <a id="electrician" class="category-card" href="electrician.html">
+        <i class="fa-solid fa-bolt"></i>
+        <h3>Electrician</h3>
+        <p>Wiring, lights, appliances</p>
+      </a>
+      <a id="plumber" class="category-card" href="#">
+        <i class="fa-solid fa-faucet-drip"></i>
+        <h3>Plumber</h3>
+        <p>Leaks, fittings, installations</p>
+      </a>
+      <a id="cleaner" class="category-card" href="#">
+        <i class="fa-solid fa-broom"></i>
+        <h3>Cleaner</h3>
+        <p>Home & office cleaning</p>
+      </a>
+      <a id="carpenter" class="category-card" href="#">
+        <i class="fa-solid fa-hammer"></i>
+        <h3>Carpenter</h3>
+        <p>Woodwork & repair</p>
+      </a>
+      <a id="beautician" class="category-card" href="#">
+        <i class="fa-solid fa-spa"></i>
+        <h3>Beautician</h3>
+        <p>Salon & beauty at home</p>
+      </a>
+      <a id="mechanic" class="category-card" href="#">
+        <i class="fa-solid fa-car"></i>
+        <h3>Mechanic</h3>
+        <p>Vehicle servicing & repair</p>
+      </a>
+      <!-- add more categories as needed -->
+    </section>
+  </main>
+
+  <footer class="site-footer" >
+    <div class="footer-grid">
+      <div>
+        <div class="brand-inline"><span class="brand-mark">S</span><strong>ServEase</strong></div>
+        <p class="muted">Trusted local services at your fingertips.</p>
+      </div>
+      <div>
+        <h4>For Customers</h4>
+        <a href="index.html">Home</a><br>
+        <a href="how.html">How It Works</a>
+      </div>
+      <div>
+        <h4>For Providers</h4>
+        <a href="provider.html">Become a Provider</a>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <a href="#">About</a>
+      </div>
+    </div>
+    <div class="copyright">© 2025 ServEase</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

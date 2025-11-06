@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ServEase — Home</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body class="theme-blue">
+  <header class="nav">
+    <div class="brand"><span class="brand-mark">S</span><span>ServEase</span></div>
+    <nav class="nav-links">
+      <a href="how.html">How It Works</a>
+      <a href="categories.html">Categories</a>
+      <a href="provider.html">Become a Provider</a>
+      <a href="signin.html">Sign In</a>
+      <a href="join.html" class="btn primary">Get Started</a>
+    </nav>
+    <button class="nav-toggle" aria-label="menu" onclick="toggleMobileMenu()">☰</button>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero hero-large" style="padding: 190px;">
+      <div class="hero-inner">
+        <h1>Service Made Easy</h1>
+        <p class="lead">Connect with verified local professionals — instant booking, transparent pricing, trusted ratings.</p>
+
+        <form id="home-search" class="search-bar" onsubmit="handleSearch(event)">
+          <input type="text" placeholder="What service do you need? e.g. Electrician" id="search-input" required>
+          <select id="city">
+            <option value="">Select city</option>
+            <option>Hyderabad</option>
+            <option>Bengaluru</option>
+            <option>Chennai</option>
+            <option>Mumbai</option>
+          </select>
+          <button class="btn primary" type="submit"><i class="fa fa-search"></i>&nbsp;Find</button>
+        </form>
+
+        <div class="hero-stats">
+          <div>🔸 <strong>1000+</strong> Providers</div>
+          <div>🔸 <strong>50k+</strong> Customers</div>
+          <div>🔸 <strong>4.8</strong> Avg Rating</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How (teaser) -->
+    <section class="teaser" style="padding: 70px;">
+      <h2 style="margin-left: 500px; margin-bottom: 100px;">How it works — 4 simple steps</h2>
+      <div class="four-grid" style="margin-bottom: 100px;">
+        <div class="card small">
+          <div class="icon-circle"><i class="fa fa-search"></i></div>
+          <h4>Search</h4>
+          <p>Look for the service you need.</p>
+        </div>
+        <div class="card small">
+          <div class="icon-circle"><i class="fa fa-user-check"></i></div>
+          <h4>Choose</h4>
+          <p>Pick a verified professional.</p>
+        </div>
+        <div class="card small">
+          <div class="icon-circle"><i class="fa fa-calendar-check"></i></div>
+          <h4>Book</h4>
+          <p>Schedule a time that suits you.</p>
+        </div>
+        <div class="card small">
+          <div class="icon-circle"><i class="fa fa-star"></i></div>
+          <h4>Review</h4>
+          <p>Rate the service and help others.</p>
+        </div>
+      </div>
+      <div class="center-row">
+        <a href="how.html" class="btn outline">See Full Flow</a>
+      </div>
+    </section>
+
+    <!-- Categories preview -->
+    <section class="categories-preview" style="padding: 60px;">
+      <h2 style="margin-bottom: 80px; margin-left: 560px;">Popular Categories</h2>
+      <div class="categories-row" style="margin-bottom: 50px;">
+        <a class="cat" href="electrician.html"><i class="fa-solid fa-bolt"></i><span>Electrician</span></a>
+        <a class="cat" href="categories.html#plumber"><i class="fa-solid fa-faucet-drip"></i><span>Plumber</span></a>
+        <a class="cat" href="categories.html#cleaner"><i class="fa-solid fa-broom"></i><span>Cleaner</span></a>
+        <a class="cat" href="categories.html#carpenter"><i class="fa-solid fa-hammer"></i><span>Carpenter</span></a>
+        <a class="cat" href="categories.html#beautician"><i class="fa-solid fa-spa"></i><span>Beautician</span></a>
+        <a class="cat" href="categories.html#mechanic"><i class="fa-solid fa-car"></i><span>Mechanic</span></a>
+      </div>
+      <div class="center-row">
+        <a href="categories.html" class="btn primary">Browse All Categories</a>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-compact" style="padding: 90px; background-color: #fff;">
+      <div class="cta-inner">
+        <h3 style="margin-bottom: 30px; font-size: 30px;">Ready to Get Started?</h3>
+        <p style="margin-top: 10px;">Join thousands of satisfied customers using ServEase.</p>
+        <div>
+          <a href="join.html" class="btn primary" style="margin-bottom: 20px; margin-top: 20px;">Join Now</a><br>
+          <a href="provider.html" class="btn outline">Become a Provider</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div>
+        <div class="brand-inline"><span class="brand-mark">S</span><strong>ServEase</strong></div>
+        <p class="muted">Connecting trusted local providers with customers who need them.</p>
+      </div>
+      <div>
+        <h4>For Customers</h4>
+        <a href="categories.html">Find Services</a><br>
+        <a href="how.html">How It Works</a><br>
+        <a href="signin.html">Sign In</a>
+      </div>
+      <div>
+        <h4>For Providers</h4>
+        <a href="provider.html">Become a Provider</a><br>
+        <a href="join.html">Join / Pricing</a>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <a href="#">About</a><br>
+        <a href="#">Careers</a><br>
+        <a href="#">Contact</a>
+      </div>
+    </div>
+    <div class="copyright" >© 2025 ServEase | All rights reserved</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sign In — ServEase</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body class="theme-navy">
+  <header class="nav">
+    <div class="brand"><span class="brand-mark">S</span><span>ServEase</span></div>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="categories.html">Categories</a>
+      <a href="provider.html">Become a Provider</a>
+      <a href="join.html" class="btn primary">Get Started</a>
+    </nav>
+    <button class="nav-toggle" aria-label="menu" onclick="toggleMobileMenu()">☰</button>
+  </header>
+
+  <main class="page-wrap" style="padding: 120px;">
+    <section class="auth-card">
+      <h2 style="color: black; margin-bottom: 10px;">Sign In</h2>
+      <form id="signin-form" onsubmit="handleSignin(event)">
+        <div class="form-row">
+          <label style="color: black;">Email or Phone</label>
+          <input required type="text" id="signin-user">
+        </div>
+        <div class="form-row" style="margin-bottom: 20px;">
+          <label style="color: black;">Password</label>
+          <input required type="password" id="signin-pass">
+        </div>
+        <div class="form-actions">
+          <button class="btn primary" type="submit">Sign In</button>
+          <a href="join.html" class="btn outline">Create Account</a>
+        </div>
+      </form>
+      
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div>
+        <div class="brand-inline"><span class="brand-mark">S</span><strong>ServEase</strong></div>
+        <p class="muted">Manage bookings and profiles.</p>
+      </div>
+      <div>
+        <h4>Help</h4>
+        <a href="#">Support</a>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <a href="#">About</a>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <a href="#">Terms</a>
+      </div>
+    </div>
+    <div class="copyright">© 2025 ServEase</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

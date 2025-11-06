@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Join ServEase — Get Started</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body class="theme-pink">
+  <header class="nav">
+    <div class="brand"><span class="brand-mark">S</span><span>ServEase</span></div>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="categories.html">Categories</a>
+      <a href="provider.html">Become a Provider</a>
+      <a href="signin.html">Sign In</a>
+      <a href="join.html" class="btn primary">Get Started</a>
+    </nav>
+    <button class="nav-toggle" aria-label="menu" onclick="toggleMobileMenu()">☰</button>
+  </header>
+
+  <main class="page-wrap">
+    <section class="page-hero">
+      <h1>Join ServEase</h1>
+      <p class="lead">Create your account and book trusted services in minutes.</p>
+    </section>
+
+    <section class="signup-form">
+      <form id="join-form" onsubmit="handleJoin(event)">
+        <div class="form-row">
+          <label>Full name</label>
+          <input required type="text" id="join-name">
+        </div>
+        <div class="form-row">
+          <label>Email</label>
+          <input required type="email" id="join-email">
+        </div>
+        <div class="form-row">
+          <label>Phone</label>
+          <input required type="tel" id="join-phone">
+        </div>
+        <div class="form-actions">
+          <button class="btn primary" type="submit">Create Account</button>
+          <a href="signin.html" class="btn outline">Already have account</a>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div>
+        <div class="brand-inline"><span class="brand-mark">S</span><strong>ServEase</strong></div>
+        <p class="muted">Sign up and start booking.</p>
+      </div>
+      <div>
+        <h4>Support</h4>
+        <a href="#">Help Center</a>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <a href="#">About</a>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <a href="#">Contact</a>
+      </div>
+    </div>
+    <div class="copyright">© 2025 ServEase</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

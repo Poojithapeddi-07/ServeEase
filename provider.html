@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Become a Provider — ServEase</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body class="theme-orange">
+  <header class="nav">
+    <div class="brand"><span class="brand-mark">S</span><span>ServEase</span></div>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="categories.html">Categories</a>
+      <a href="how.html">How It Works</a>
+      <a href="signin.html">Sign In</a>
+      <a href="join.html" class="btn primary">Get Started</a>
+    </nav>
+    <button class="nav-toggle" aria-label="menu" onclick="toggleMobileMenu()">☰</button>
+  </header>
+
+  <main class="page-wrap">
+    <section class="page-hero">
+      <h1>Become a Provider</h1>
+      <p class="lead">Join ServEase and reach more customers. Fast onboarding and support.</p>
+    </section>
+
+    <section class="provider-form">
+      <form id="provider-signup" onsubmit="handleProviderSignup(event)">
+        <div class="form-row">
+          <label>Full name</label>
+          <input required type="text" id="prov-name">
+        </div>
+        <div class="form-row">
+          <label>Phone</label>
+          <input required type="tel" id="prov-phone">
+        </div>
+        <div class="form-row">
+          <label>Service category</label>
+          <select id="prov-category">
+            <option>Electrician</option>
+            <option>Plumber</option>
+            <option>Cleaner</option>
+            <option>Carpenter</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <label>Brief bio</label>
+          <textarea id="prov-bio"></textarea>
+        </div>
+        <div class="form-actions">
+          <button class="btn primary" type="submit">Submit & Get Started</button>
+          <a href="signin.html" class="btn outline">Already have an account?</a>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div>
+        <div class="brand-inline"><span class="brand-mark">S</span><strong>ServEase</strong></div>
+        <p class="muted">Help people with your skills.</p>
+      </div>
+      <div>
+        <h4>Resources</h4>
+        <a href="#">Provider Guide</a>
+        <a href="#">Support</a>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <a href="#">About</a>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <a href="#">Contact Us</a>
+      </div>
+    </div>
+    <div class="copyright">© 2025 ServEase</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
